@@ -2,7 +2,7 @@
 
 SSCCOps Maintainer Onboarding 5회차(Framework Migration)를 시작할 때 쓰는 화면 코드입니다.
 4회차까지 완성한 HTML, JavaScript 화면이고, 5회차에서 이 코드를 Next.js로 옮깁니다.
-서버는 [onboarding-todo-server-week5](https://github.com/bell-person-ii/onboarding-todo-server-week5)에 있습니다.
+서버는 [onboarding-todo-server-week5](https://github.com/sscc-lab/onboarding-todo-server-week5)에 있습니다.
 
 ## 들어 있는 것
 
