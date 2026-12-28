@@ -34,3 +34,12 @@ python3 -m http.server 5500       # http://localhost:5500 (Windows: python -m ht
 - 서버의 `ALLOWED_ORIGINS`에 화면을 배포한 주소를 추가하세요. 빠뜨리면 화면에 `Failed to fetch`가 나옵니다.
 - `main` 보호 규칙은 복사되지 않으니 다시 설정하세요.
 - Cloudflare Pages를 처음 설정한다면 [3회차 안내](https://github.com/sscc-lab/onboarding-todo-web)를 참고하세요.
+
+## 5회차 3단계에서 쓰는 Next.js 버전
+
+16.5.3 이상을 쓰세요. 16.0부터 16.4.0까지는 원격 코드 실행 취약점이 있습니다([GHSA-2464-fhr4-w9xw](https://github.com/advisories/GHSA-2464-fhr4-w9xw)). `package.json`에 더 낮은 버전이 있으면 아래 명령으로 올립니다.
+
+```bash
+npm install next@16.5.3 eslint-config-next@16.5.3
+npm audit     # found 0 vulnerabilities
+```
